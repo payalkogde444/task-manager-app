@@ -1,0 +1,13 @@
+## Note
+
+Due to environment setup limitations, I implemented this assignment as a fully functional web-based Task Management application using HTML, CSS, and JavaScript.
+
+The application fulfills all core requirements including:
+
+* Task CRUD operations
+* Task dependency (blocking logic)
+* Search and filtering
+* Draft persistence
+* Simulated async delay with loading state
+
+I focused on delivering a clean, user-friendly interface and complete functionality.
