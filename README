@@ -1,13 +1,27 @@
-## Note
+# Task Management App
 
-Due to environment setup limitations, I implemented this assignment as a fully functional web-based Task Management application using HTML, CSS, and JavaScript.
+## Overview
 
-The application fulfills all core requirements including:
+This is a Task Management application built using HTML, CSS, and JavaScript.
 
-* Task CRUD operations
+## Features
+
+* Create, update, and delete tasks
 * Task dependency (blocking logic)
-* Search and filtering
+* Search tasks by title
+* Filter tasks by status
 * Draft persistence
-* Simulated async delay with loading state
+* Simulated 2-second delay with loading state
 
-I focused on delivering a clean, user-friendly interface and complete functionality.
+## How to Run
+
+1. Download the project
+2. Open index.html in your browser
+
+## Technical Note
+
+Due to environment setup limitations, this project was implemented as a web application instead of Flutter. The logic and features match the assignment requirements.
+
+## Demo Video
+
+
